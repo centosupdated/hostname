@@ -1,7 +1,7 @@
 Summary: Utility to set/show the host name or domain name
 Name: hostname
 Version: 3.20
-Release: 6%{?dist}
+Release: 7%{?dist}
 License: GPLv2+
 Group: System Environment/Base
 URL: http://packages.qa.debian.org/h/hostname.html
@@ -61,6 +61,9 @@ fi
 %{_libexecdir}/%{name}/*
 
 %changelog
+* Thu May  6 2021 Pavel Zhukov <pzhukov@redhat.com> - 3.20-7
+- Nisdomainname service depends on network
+
 * Fri Jul 13 2018 Fedora Release Engineering <releng@fedoraproject.org> - 3.20-6
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_29_Mass_Rebuild
 
