@@ -1,7 +1,7 @@
 Summary: Utility to set/show the host name or domain name
 Name: hostname
 Version: 3.20
-Release: 7%{?dist}
+Release: 7%{?dist}.0.1
 License: GPLv2+
 Group: System Environment/Base
 URL: http://packages.qa.debian.org/h/hostname.html
@@ -61,6 +61,9 @@ fi
 %{_libexecdir}/%{name}/*
 
 %changelog
+* Thu Jun 03 2021 Carl George <carl@redhat.com> - 3.20-7.0.1
+- Manually revert 3.20-7 with positive release bump rhbz#1956378
+
 * Thu May  6 2021 Pavel Zhukov <pzhukov@redhat.com> - 3.20-7
 - Nisdomainname service depends on network
 
